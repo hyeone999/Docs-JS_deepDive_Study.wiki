@@ -32,7 +32,7 @@
 ---
 
 ## 💻 예제 코드
-- 실습 코드 및 실전 예제는 [코드 디렉토리](https://github.com/hyeone999/Docs-JS_deepDive_Study/tree/main/code)에서 확인할 수 있습니다.
+- 실습 코드 및 실전 예제는 [코드 디렉토리](https://github.com/hyeone999/Docs-JS_deepDive_Study)에서 확인할 수 있습니다.
 
 ---
 
