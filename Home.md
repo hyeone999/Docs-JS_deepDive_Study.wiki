@@ -24,7 +24,7 @@
 
 | 주차 | 주제 | 요약 링크 |
 |------|------|-----------|
-| ✅ 1주차 | 변수 / 표현식과 문 / 데이터 타입 | [바로가기](https://github.com/hyeone999/Docs-JS_deepDive_Study/wiki/01.-%EB%B3%80%EC%88%98,-%ED%91%9C%ED%98%84%EC%8B%9D,-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%83%80%EC%9E%85) |
+| ✅ 1주차 | 변수 / 표현식과 문 / 데이터 타입 | [바로가기](https://github.com/hyeone999/Docs-JS_deepDive_Study/wiki/1%EC%A3%BC%EC%B0%A8_%EA%B9%80%ED%98%84%EC%A4%91_%ED%9A%8C%EA%B3%A0%EB%A1%9D) |
 | ⏳ 2주차 | 연산자 / 제어문 / 타입 변환과 단축 평가 | 준비 중 |
 | ⏳ 3주차 | 객체 / 함수 / 스코프 | 준비 중 |
 | ⏳ 4주차 | 실행 컨텍스트 / 클로저 | 준비 중 |
