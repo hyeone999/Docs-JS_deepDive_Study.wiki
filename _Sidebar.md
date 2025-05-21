@@ -34,7 +34,7 @@
 - [방성준]
 - [권태영]
 - [이서연]
-- [김다연]
+- [김다연](https://github.com/hyeone999/Docs-JS_deepDive_Study/wiki/2%EC%B0%A8_1%EC%A3%BC%EC%B0%A8_%EA%B9%80%EB%8B%A4%EC%97%B0_%ED%9A%8C%EA%B3%A0%EB%A1%9D)
 
 #### 2주차
 - [김현중]
