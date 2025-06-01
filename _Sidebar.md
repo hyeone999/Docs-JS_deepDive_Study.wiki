@@ -40,7 +40,7 @@
 - [김현중]
 - [이나영](https://github.com/hyeone999/Docs-JS_deepDive_Study/wiki/2%EC%B0%A8_2%EC%A3%BC%EC%B0%A8_%EC%9D%B4%EB%82%98%EC%98%81_%ED%9A%8C%EA%B3%A0%EB%A1%9D)
 - [홍준표]
-- [방성준]
+- [방성준](https://github.com/hyeone999/Docs-JS_deepDive_Study/wiki/2%EC%B0%A8_2%EC%A3%BC%EC%B0%A8_%EB%B0%A9%EC%84%B1%EC%A4%80_%ED%9A%8C%EA%B3%A0%EB%A1%9D)
 - [권태영]
 - [이서연](https://github.com/hyeone999/Docs-JS_deepDive_Study/wiki/2%EC%B0%A8_2%EC%A3%BC%EC%B0%A8_%EC%9D%B4%EC%84%9C%EC%97%B0_%ED%9A%8C%EA%B3%A0%EB%A1%9D)
 - [김다연](https://github.com/hyeone999/Docs-JS_deepDive_Study/wiki/2%EC%B0%A8_2%EC%A3%BC%EC%B0%A8_%EA%B9%80%EB%8B%A4%EC%97%B0_%ED%9A%8C%EA%B3%A0%EB%A1%9D)
