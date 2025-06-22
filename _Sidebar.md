@@ -57,7 +57,7 @@
 #### 4주차
 - [김현중]
 - [이나영]
-- [홍준표]
+- [홍준표](https://github.com/hyeone999/Docs-JS_deepDive_Study/wiki/4%EC%A3%BC%EC%B0%A8_%ED%99%8D%EC%A4%80%ED%91%9C_%ED%9A%8C%EA%B3%A0%EB%A1%9D_part-2)
 - [방성준]
 - [권태영]
 - [이서연]
